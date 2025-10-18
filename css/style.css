@@ -1,0 +1,552 @@
+/* --- Variables y Estilos Globales --- */
+:root {
+    --primary-color: #25A6E4;
+    --secondary-color: #7DD3FC;
+    --dark-blue: #0D2A4B;
+    --text-gray: #5A7184;
+    --bg-light: #F8FAFC;
+    --white: #FFFFFF;
+    --border-color: #E2E8F0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    color: var(--text-gray);
+    background-color: var(--white);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Botones --- */
+.btn {
+    display: inline-block;
+    padding: 10px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    color: var(--dark-blue);
+    font-size: 18px;
+    padding: 12px 28px;
+}
+
+/* --- Header y Navegación --- */
+.header {
+    background-color: var(--white);
+    padding: 15px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 40px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark-blue);
+    font-weight: 600;
+}
+
+/* --- Sección Hero --- */
+.hero {
+    padding: 60px 0;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    color: var(--dark-blue);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text .highlight {
+    color: var(--primary-color);
+}
+
+.hero-text p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* --- Sección Testimonios --- */
+.testimonials {
+    padding: 60px 0;
+}
+
+.testimonials-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.testimonial-card {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    border: 1px solid var(--border-color);
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.testimonial-card img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.testimonial-card blockquote {
+    margin: 0;
+    font-style: italic;
+    color: var(--dark-blue);
+}
+
+.testimonial-card cite {
+    margin-top: 15px;
+    font-weight: 600;
+    color: var(--text-gray);
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: var(--bg-light);
+    padding-top: 50px;
+    border-top: 1px solid var(--border-color);
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 40px;
+    gap: 40px;
+}
+
+.footer-logo {
+    max-width: 250px;
+}
+
+.footer-logo img {
+    height: 40px;
+    margin-bottom: 15px;
+}
+
+.footer-links-group {
+    display: flex;
+    gap: 60px;
+}
+
+.footer-links h4 {
+    color: var(--dark-blue);
+    margin-bottom: 15px;
+}
+
+.footer-links a {
+    display: block;
+    text-decoration: none;
+    color: var(--text-gray);
+    margin-bottom: 10px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons img {
+    height: 24px;
+}
+
+.copyright {
+    color: var(--text-gray);
+}
+
+/* --- Diseño Responsivo --- */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; /* Ocultamos los links para un futuro menú hamburguesa */
+    }
+
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image {
+        order: -1; /* Mueve la imagen arriba en móvil */
+        margin-bottom: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    .testimonials-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .footer-top, .footer-bottom, .footer-links-group {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+}
+
+/* --- Estilos Adicionales para CITAS.HTML --- */
+
+/* --- Tarjeta de Login --- */
+.login-card {
+    background-color: var(--white);
+    padding: 40px;
+    border-radius: 24px;
+    border: 1px solid var(--border-color);
+    max-width: 450px;
+    margin: 0 auto; /* Centra la tarjeta si la columna es más ancha */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.login-card h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--dark-blue);
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 600;
+    color: var(--dark-blue);
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.input-group input::placeholder {
+    color: #A0AEC0;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.register-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.register-link a {
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* --- Burbujas de Información --- */
+.hero-image.with-bubbles {
+    position: relative; /* Contenedor para posicionar las burbujas */
+}
+
+.info-bubble {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px); /* Efecto de vidrio esmerilado */
+    padding: 15px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    font-weight: 600;
+    color: var(--dark-blue);
+}
+
+.bubble-1 {
+    top: 55%;
+    left: -40px;
+}
+
+.bubble-2 {
+    bottom: 15%;
+    right: -20px;
+    max-width: 200px;
+    font-style: italic;
+    font-weight: normal;
+    color: var(--text-gray);
+}
+
+/* --- Estilos Adicionales para REGISTRO.HTML --- */
+
+.register-section {
+    padding: 60px 0;
+    background-color: var(--white);
+}
+
+.register-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+/* --- Tarjeta de Registro --- */
+.register-card {
+    flex: 1.2; /* Damos un poco más de espacio al formulario */
+    background-color: var(--white);
+    padding: 40px 50px;
+    border-radius: 24px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.register-card h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--dark-blue);
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+/* Usamos CSS Grid para el formulario 2x2 */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dos columnas de igual tamaño */
+    gap: 25px; /* Espacio entre los campos */
+    margin-bottom: 30px;
+}
+
+.register-btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* --- Contenedor de la Imagen --- */
+.register-image-container {
+    flex: 0.8; /* La imagen ocupa un poco menos de espacio */
+    position: relative;
+    text-align: center;
+}
+
+.register-image-container img {
+    max-width: 90%;
+    height: auto;
+}
+
+.bubble-register {
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content; /* Se ajusta al contenido */
+}
+
+/* --- Estilos Adicionales para PACIENTE.HTML (Panel Paciente) --- */
+
+/* --- Header de Usuario Logueado --- */
+.header-loggedin {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.user-greeting {
+    background-color: var(--secondary-color);
+    color: var(--dark-blue);
+    font-weight: 600;
+    padding: 10px 24px;
+    border-radius: 20px;
+}
+
+/* --- Sección de Servicios --- */
+.services-section {
+    padding: 60px 0;
+    background-color: var(--white);
+}
+
+.section-intro {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-intro h1 {
+    font-size: 42px;
+    color: var(--dark-blue);
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.section-intro p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto;
+    color: var(--text-gray);
+}
+
+/* --- Cuadrícula de Tarjetas de Servicio --- */
+/* Nota: La línea punteada del diseño es un gráfico de fondo. 
+   Esta cuadrícula se enfoca en la posición y estilo de las tarjetas. */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.service-card {
+    background-color: var(--white);
+    padding: 30px;
+    border: 1px solid var(--border-color);
+    border-radius: 24px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Posicionamiento específico de la tarjeta superior */
+.service-card.top-card {
+    grid-column: 2 / 3; /* Coloca esta tarjeta en la segunda columna de la primera fila */
+    grid-row: 1;
+}
+
+.service-card img {
+    height: 50px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    color: var(--dark-blue);
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text-gray);
+    margin: 0;
+}
+
+/* --- Estilos Adicionales para ADMIN_DASHBOARD.HTML --- */
+
+.admin-grid {
+    grid-template-columns: repeat(2, 1fr); /* Creamos una base de 2 columnas */
+}
+
+/* Hacemos que la última tarjeta (la 5ta) ocupe todo el ancho de la siguiente fila */
+.admin-grid .service-card:last-child {
+    grid-column: 1 / -1; /* Ocupa desde la primera hasta la última columna */
+}
+
+/* Ajuste para pantallas más grandes para que se vea como 3 abajo */
+@media (min-width: 992px) {
+    .admin-grid {
+       grid-template-columns: repeat(6, 1fr); /* Base de 6 columnas para más control */
+    }
+    
+    /* Primera fila: dos tarjetas */
+    .admin-grid .service-card:nth-child(1) { grid-column: 1 / 4; }
+    .admin-grid .service-card:nth-child(2) { grid-column: 4 / 7; }
+
+    /* Segunda fila: tres tarjetas */
+    .admin-grid .service-card:nth-child(3) { grid-column: 1 / 3; }
+    .admin-grid .service-card:nth-child(4) { grid-column: 3 / 5; }
+    .admin-grid .service-card:nth-child(5) { grid-column: 5 / 7; }
+}
+
+/* --- Estilos Adicionales para MEDICO_DASHBOARD.HTML --- */
+
+.single-service-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0; /* Espaciado vertical */
+}
+
+/* Hacemos la tarjeta un poco más ancha en este contexto */
+.single-service-container .service-card {
+    max-width: 400px; 
+}
